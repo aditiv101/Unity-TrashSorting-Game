@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: background
+    uniqueID: 3775897507
+    locked: 0
+  - name: nature
+    uniqueID: 130109945
+    locked: 0
+  - name: toppers grounds
+    uniqueID: 3967981623
+    locked: 0
+  - name: player
+    uniqueID: 2011064505
+    locked: 0
+  - name: New Layer foreground
+    uniqueID: 1653037971
+    locked: 0
+  - name: New Layer 6
+    uniqueID: 3930271833
+    locked: 0
+  m_RenderingLayers:
+  - Default
