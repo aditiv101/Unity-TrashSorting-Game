@@ -7,13 +7,13 @@ EcoQuest is a 2D game where players sort different types of waste into the corre
 
 ## Screenshots
 
-### Gameplay Screenshot 1
-![Gameplay Screenshot 1](images/screenshot1.png)
-*Figure 1: Main gameplay screen showing the sorting interface*
+### Home Page
+![Home Page](./outputs/home%20page.png)
+*Figure 1: Home screen of the game*
 
-### Gameplay Screenshot 2
-![Gameplay Screenshot 2](images/screenshot2.png)
-*Figure 2: Level completion screen with score and achievements*
+### Trash Sorting Gameplay
+![Trash Sorting Gameplay](./outputs/Trashsorting%20page.png)
+*Figure 2: Main gameplay screen showing trash sorting interface*
 
 ## Features
 - Multiple levels of increasing difficulty
